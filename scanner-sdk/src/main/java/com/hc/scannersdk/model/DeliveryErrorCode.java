@@ -1,0 +1,14 @@
+package com.hc.scannersdk.model;
+
+public enum DeliveryErrorCode {
+    SCANNER_NOT_CONFIGURED,
+    SCANNER_CONNECTION_FAILED,
+    SCANNER_DISCONNECTED,
+    INVALID_CODE,
+    API_NOT_CONFIGURED,
+    API_TIMEOUT,
+    API_UNAUTHORIZED,
+    API_SERVER_ERROR,
+    NETWORK_UNAVAILABLE,
+    UNKNOWN
+}

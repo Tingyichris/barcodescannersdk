@@ -1,0 +1,16 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.hc.scannersdk" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+5-->INJECTED
+5-->INJECTED
+6
+7    <uses-feature
+7-->C:\androidStudio\barcodescannersdk\scanner-sdk\src\main\AndroidManifest.xml:4:5-6:36
+8        android:name="android.hardware.usb.host"
+8-->C:\androidStudio\barcodescannersdk\scanner-sdk\src\main\AndroidManifest.xml:5:9-49
+9        android:required="false" />
+9-->C:\androidStudio\barcodescannersdk\scanner-sdk\src\main\AndroidManifest.xml:6:9-33
+10
+11</manifest>
